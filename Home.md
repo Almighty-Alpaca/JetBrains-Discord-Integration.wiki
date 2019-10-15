@@ -1,1 +1,1 @@
-Welcome to the JetBrains-Discord-Integration wiki!
+Welcome to the JetBrains-Discord-Integration wiki! This is where (some) documentation will be kept for how to use and edit the project properly.
