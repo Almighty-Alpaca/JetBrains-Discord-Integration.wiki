@@ -22,7 +22,7 @@ También puedes ver [el plugin en la mísma página de JetBrains](https://plugin
 
 #### Ayuda!! El plugin no se muestra en mi Discord!
 
-<h4 align="left"><u>Probles/arreglos comunes</u></h4>
+<h4 align="left"><u>Problemas/soluciones comunes</u></h4>
 
 1) El plugin no funciona en la versión web de Discord.
 2) Debido a funciones de seguridad de Windows, si inicias Discord como administrador, también deberás hacer lo mísmo con tu IDE.
