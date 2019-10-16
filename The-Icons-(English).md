@@ -60,7 +60,7 @@ If you leave the ones which come with the project and run the uploader script, i
 
 <hr/>
 
-5. Once step 4 is done, you will have to get your Discord token and fill it in [the secrets file](https://github.com/Almighty-Alpaca/JetBrains-Discord-Integration/blob/master/secrets.gradle.kts.template)
+5. Once step 4 is done, you will have to get your Discord token and fill it in [the secrets file](https://github.com/Almighty-Alpaca/JetBrains-Discord-Integration/blob/master/secrets.gradle.kts.template).
 * [How to get your token.](https://discordhelp.net/discord-token).
 
 <hr/>
