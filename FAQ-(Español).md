@@ -2,7 +2,7 @@
 
 #### ¿Qué es esto de JetBrains-Discord-Integration? 
 
-JetBrains-Discord-Integration es un plugin hecho para los IDEs de JetBrains, el cual los integra con Discord, permitiendotete así mostrar el IDE, proyecto, e incluso el archivo en el que estás trabajando como si se tratar de un juego en la interfaz de Discord (*Jugando a...*), así:
+JetBrains-Discord-Integration es un plugin hecho para los IDEs de JetBrains, el cual los integra con Discord, permitiendotete así mostrar el IDE, proyecto, e incluso el archivo en el que estás trabajando como si se tratara de un juego en la interfaz de Discord (*Jugando a...*), así:
 
 <p align="center">
   <img src="https://plugins.jetbrains.com/files/10233/screenshot_20180.png"/>
