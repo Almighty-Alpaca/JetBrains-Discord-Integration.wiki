@@ -9,6 +9,7 @@ Welcome to the JetBrains-Discord-Integration wiki! This is where (some) document
 ### Español
 
 * [FAQ](https://github.com/Almighty-Alpaca/JetBrains-Discord-Integration/wiki/FAQ-(Espa%C3%B1ol))
+* [Los Íconos](https://github.com/Almighty-Alpaca/JetBrains-Discord-Integration/wiki/Los-%C3%8Dconos-(Espa%C3%B1ol))
 
 <hr/>
 
