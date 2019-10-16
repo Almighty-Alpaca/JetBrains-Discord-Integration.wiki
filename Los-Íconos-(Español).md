@@ -61,7 +61,7 @@ Si dejas las IDs que vienen con el proyecto y ejecutas el script para subir las 
 <hr/>
 
 5. Una vez que el paso 4 esté completo, tendrás que obtener tu Discord token y colocarla [este archivo de llaves](https://github.com/Almighty-Alpaca/JetBrains-Discord-Integration/blob/master/secrets.gradle.kts.template).
-* [Como obtener tu token.](https://discordhelp.net/discord-token).
+* [Como obtener tu token](https://discordhelp.net/discord-token).
 
 <hr/>
 
