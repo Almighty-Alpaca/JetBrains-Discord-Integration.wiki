@@ -11,7 +11,7 @@ JetBrains-Discord-Integration es un plugin hecho para los IDEs de JetBrains, el 
 
 #### ¿Dónde puedo descargar este plugin?
 
-El plugin puede encontrarse en el mercado de plugins que ofrece JetBrains dentro de sus propios IDEs. Simplemente busca la palabra "Discord", y éste plugin debiera aparecer de inmediato. Simplemente sigue las instrucciones de como encontrar e instalar el plugin disponibles en el README del propio proyecto:
+El plugin puede encontrarse en el mercado de plugins que ofrece JetBrains dentro de sus propios IDEs. Simplemente busca la palabra "Discord", y este plugin debiera aparecer de inmediato. Simplemente sigue las instrucciones de como encontrar e instalar el plugin disponibles en el README del propio proyecto:
 
 * [Guía de instalación](https://github.com/Almighty-Alpaca/JetBrains-Discord-Integration#installation) 
 
