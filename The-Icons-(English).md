@@ -84,7 +84,7 @@ This will tell the plugin where to upload the `themes` & `languages` directories
 
 <hr/>
 
-9. This is when you should execute the uploader:
+9. This is when you should execute the uploader task:
 > `./gradlew upload`
 
 <hr/>
